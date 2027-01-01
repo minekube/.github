@@ -18,6 +18,7 @@
   <a href="https://github.com/minekube/gate"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gate-dark.svg"><img src="assets/gate-light.svg" alt="Gate: the lightweight Minecraft proxy" width="400"></picture></a>
   <a href="https://github.com/minekube/connect"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/connect-dark.svg"><img src="assets/connect-light.svg" alt="Connect: put any Minecraft server online, for Java and Bedrock" width="400"></picture></a>
   <a href="https://github.com/minekube/geyserite"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/geyserite-dark.svg"><img src="assets/geyserite-light.svg" alt="Geyserite: Bedrock players on Java servers" width="400"></picture></a>
+  <a href="https://github.com/minekube/vivianite"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vivianite-dark.svg"><img src="assets/vivianite-light.svg" alt="Vivianite: Minecraft 1.7 to 26.4 on one server" width="400"></picture></a>
   <a href="https://github.com/minekube/minekube"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg"><img src="assets/toolkit-light.svg" alt="Minekube: the open way to build game platforms" width="400"></picture></a>
   <a href="https://github.com/minekube/minekube/tree/main/packages/platform/client"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/client-dark.svg"><img src="assets/client-light.svg" alt="Client: the Minecraft client, open to your code, coming with Minekube" width="400"></picture></a>
 </p>
